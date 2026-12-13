@@ -2,7 +2,7 @@
 
 I would like to sincerely thank all the students who voluntarily participated in this research survey.
 
-I am also grateful to my classmates who helped circulate the survey invitation among NEB +2 and A-Level student networks.
+I am also grateful to my friends who helped circulate the survey invitation among NEB +2 and A-Level student networks.
 
 Their assistance in reaching potential participants contributed to the collection of responses for this study.
 
